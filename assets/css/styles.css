@@ -16,6 +16,15 @@ body {
     font-size: 1.6rem;
 }
 
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-sora);
+}
+
 a,
 button,
 input,
@@ -24,4 +33,72 @@ textarea {
     font-size: inherit;
     font-family: inherit;
     color: inherit;
+    -webkit-tap-highlight-color: inherit;
+}
+
+/* ====================COMMON===================== */
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 1170px;
+    max-width: calc(100% - 48px);
+    margin: 0 auto;
+}
+
+.btn {
+    display: inline-block;
+    --height: 56px;
+    min-width: 130px;
+    height: var(--height);
+    line-height: var(--height);
+    border: 1px solid rgba(255, 91, 46, 0.7);
+    border-radius: 99px;
+    font-weight: 500;
+    font-size: 1.6rem;
+    color: rgba(255, 91, 46, 1);
+    text-align: center;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* ====================HEADER===================== */
+.header {
+    padding: 26px 0;
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar__list {
+    display: flex;
+}
+
+.navbar__link,
+.header__actions-signin {
+    font-weight: 500;
+    font-size: 1.4rem;
+    line-height: 1;
+    color: rgba(94, 96, 133, 1);
+    padding: 8px 18px;
+}
+
+.navbar__link:hover {
+    color: rgba(0, 9, 88, 1);
+    text-shadow: 1px 0 currentColor;
+}
+
+.header__actions-signup {
+    --height: 50px;
+    min-width: 117px;
+    color: rgba(0, 9, 88, 1);
+    border-color: rgba(0, 9, 88, 0.7);
+    font-weight: 600;
+    font-size: 1.4rem;
 }
